@@ -189,7 +189,7 @@ export const sortOptions = [
 export const brandIntro = {
   eyebrow: "JOWAY INDUSTRIES LLC",
   title: "Contemporary Florida living — without the cliché.",
-  body: "From Merritt Island, we look at everyday life through light, space, and use. Open skies and coastal air are atmosphere, not a theme. The collection is for modern rooms, practical weekends, and the objects that make both feel easier.",
+  body: "We look at everyday life through light, space, and use. Open skies and coastal air are atmosphere, not a theme. The collection is for modern rooms, practical weekends, and the objects that make both feel easier.",
   image: "/banners/intro.jpg",
 };
 

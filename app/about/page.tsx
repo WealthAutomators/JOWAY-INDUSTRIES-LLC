@@ -30,7 +30,7 @@ export default function AboutPage() {
               calm forms, and objects that earn a place in daily life.
             </p>
             <p className="mt-4">
-              Based at 2310 COCONUT LN, MERRITT ISLAND, FL 32952, we look at Florida living through light
+              We look at Florida living through light
               and space rather than souvenir imagery. The store is meant to feel modern, bright, and easy
               to shop — not themed.
             </p>
