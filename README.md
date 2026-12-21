@@ -3,8 +3,6 @@
 Contemporary Florida lifestyle storefront built on the existing Next.js ecommerce engine.
 
 JOWAY INDUSTRIES LLC  
-2310 COCONUT LN  
-MERRITT ISLAND, FL 32952  
 jowayindustriesllc@gmail.com
 
 ## Tech Stack
